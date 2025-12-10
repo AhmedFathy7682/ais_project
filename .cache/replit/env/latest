@@ -1,0 +1,55 @@
+declare -gx HOSTNAME=e8f342e2b6a9
+declare -gx HOME=/home/runner
+declare -gx XDG_CONFIG_HOME=/home/runner/pro/.config
+declare -gx REPLIT_RTLD_LOADER=1
+declare -gx REPLIT_BASHRC=/nix/store/1dixvnrbgnmg49kwfqfd5by5kvagif3z-replit-bashrc/bashrc
+declare -gx SSL_CERT_FILE=/etc/ssl/certs/ca-certificates.crt
+declare -gx REPLIT_DB_URL=https://kv.replit.com/v0/eyJhbGciOiJIUzUxMiIsImlzcyI6ImNvbm1hbiIsImtpZCI6InByb2Q6MSIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJjb25tYW4iLCJleHAiOjE3MzQyOTc4NjUsImlhdCI6MTczNDE4NjI2NSwiZGF0YWJhc2VfaWQiOiJlYjdkYTY3Ni0yMmY2LTQyZmUtOTU1ZS02NTQ5OGM5OTdkYTMifQ.MNevapEr0JQnIV2WrxCktnPOzsOZ7eNNQhp4UBctxdpVhJgYI1heikUDbktGHr8JUgXany9sTQLUDuDi_wBn4w
+declare -gx REPLIT_DEV_DOMAIN=eb7da676-22f6-42fe-955e-65498c997da3-00-vymvcb74gqw8.worf.replit.dev
+declare -gx NODE_EXTRA_CA_CERTS=/etc/ssl/certs/ca-certificates.crt
+declare -gx REPLIT_PID1_FLAG_NIXMODULES_BEFORE_REPLIT_NIX=1
+declare -gx XDG_DATA_HOME=/home/runner/pro/.local/share
+declare -gx GIT_ASKPASS=replit-git-askpass
+declare -gx PROMPT_DIRTRIM=2
+declare -gx REPLIT_LD_AUDIT=/nix/store/n5x1kgbz8zjh63ymsijbislyi1n1hir6-replit_rtld_loader-1/rtld_loader.so
+declare -gx REPLIT_SUBCLUSTER=interactive
+declare -gx REPL_PUBKEYS='{"crosis-ci":"7YlpcYh82oR9NSTtSYtR5jDL4onNzCGJGq6b+9CuZII=","crosis-ci:1":"7YlpcYh82oR9NSTtSYtR5jDL4onNzCGJGq6b+9CuZII=","crosis-ci:latest":"7YlpcYh82oR9NSTtSYtR5jDL4onNzCGJGq6b+9CuZII=","prod":"tGsjlu/BJvWTgvMaX7acuUb7AO1dXOrRiuk7y083RFE=","prod:1":"tGsjlu/BJvWTgvMaX7acuUb7AO1dXOrRiuk7y083RFE=","prod:2":"8uGN+vfszlnV93/HCSHlVLG0xddMlPkir1Ni4JKT4+w=","prod:3":"9+MCOSHQSQlcodXoot8dC8NLhc862nLkx1/VMsbY2h8=","prod:4":"8uGN+vfszlnV93/HCSHlVLG0xddMlPkir1Ni4JKT4+w=","prod:5":"9+MCOSHQSQlcodXoot8dC8NLhc862nLkx1/VMsbY2h8=","prod:latest":"tGsjlu/BJvWTgvMaX7acuUb7AO1dXOrRiuk7y083RFE=","vault-goval-token":"D5jJoMx1Ml54HM92NLgXl+MzptwDqbSsfyFG6f52g9E=","vault-goval-token:1":"D5jJoMx1Ml54HM92NLgXl+MzptwDqbSsfyFG6f52g9E=","vault-goval-token:latest":"D5jJoMx1Ml54HM92NLgXl+MzptwDqbSsfyFG6f52g9E="}'
+declare -gx REPL_SLUG=pro
+declare -gx REPL_IDENTITY_KEY=k2.secret.MBwtcGWWef8lQmyv45VO9efmpYOX5JlNjHKU5T8YWVrG-835v3tZPM6wNEtiefGLUKKBNUdyCKpFErLU_g8Llg
+declare -gx REPLIT_CLI=/nix/store/xxbzqy7r7kc3pyhbwsddah64hxflpys8-pid1-0.0.1/bin/replit
+declare -gx NIX_PATH=nixpkgs=/home/runner/.nix-defexpr/channels/nixpkgs-stable-23_11:/home/runner/.nix-defexpr/channels
+declare -gx REPL_ID=eb7da676-22f6-42fe-955e-65498c997da3
+read -r _new_path <<< "/nix/store/4ckdz7lmcq2hj34b494ibii83fp2r8rc-pid1/bin:/nix/store/r9mg4dazb6pfbbrjvj9xsa0dsc38l8k0-replit-runtime-path/bin:/home/runner/.nix-profile/bin:/home/runner/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+#PATH=/nix/store/4ckdz7lmcq2hj34b494ibii83fp2r8rc-pid1/bin:/nix/store/r9mg4dazb6pfbbrjvj9xsa0dsc38l8k0-replit-runtime-path/bin:/home/runner/.nix-profile/bin:/home/runner/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+if [ -e "/run/replit/env/last" ]; then read -r _last_path < <(\grep '^#PATH=' /run/replit/env/last | cut -f 2 -d =); fi
+_user_components="$(\tr : $'\n' <<< "${PATH:-}" |\grep -xv -f <(\tr : $'\n' <<< "${_last_path}") |\tr $'\n' :)"
+declare -gx PATH="${_user_components}${_new_path}"
+declare -gx DIRENV_CONFIG=/etc/direnv
+declare -gx REPLIT_NIX_CHANNEL=stable-23_11
+declare -gx REPLIT_DOMAINS=eb7da676-22f6-42fe-955e-65498c997da3-00-vymvcb74gqw8.worf.replit.dev
+declare -gx REPL_IMAGE=gcr.io/marine-cycle-160323/nix:bf8590a3e2f0a8b70b7ca175eeed9074dffbfca9
+declare -gx REPLIT_RIPPKGS_INDICES=/nix/store/72dfj6fpcs0xzy908kb6dkdmh7n4gjia-rippkgs-indices
+declare -gx REPLIT_PID1_VERSION=0.0.0-02d2349
+declare -gx REPL_HOME=/home/runner/pro
+declare -gx REPL_OWNER=ahmadfathy7682
+declare -gx GIT_EDITOR=replit-git-editor
+declare -gx REPLIT_PID1_FLAG_REPLIT_RTLD_LOADER=1
+declare -gx REPL_IDENTITY=v2.public.Q2lSbFlqZGtZVFkzTmkweU1tWTJMVFF5Wm1VdE9UVTFaUzAyTlRRNU9HTTVPVGRrWVRNU0RtRm9iV0ZrWm1GMGFIazNOamd5R2dOd2NtOGlKR1ZpTjJSaE5qYzJMVEl5WmpZdE5ESm1aUzA1TlRWbExUWTFORGs0WXprNU4yUmhNempJMHFJU1doTUtCSGR2Y21ZU0MybHVkR1Z5WVdOMGFYWmwytgH19_BE7JxnUj-SIeLJjbhhJfnnbDLFtGSEaeBI1negJGjifl6pP0VAANfUtir_ll6Tk1A0RsurMolYjE4F.R0FFaUJtTnZibTFoYmhLYkNIWXlMbkIxWW14cFl5NVJNbVF6VTFkc2VHTnFTakZhTVd4U1pVVTBlbGRIZUROVFZrNUZVVmR3WVdKdVdUSk9hMHB2VVhwSk1GUnRWbGxSVjJoMlVUQmtRbFpYUmt0YU1qbHlWMnhrU2sweGNFaFNWRXBQWld4c01GUlhjRXRpVlRWd1RVUkNUbUpXY0hOVVJsSnlUVlUxV0ZaWVVrOWhiRlYzVkRGU2IyRnJPVlZoZWs1aFVqQldObEl5YUVKVk1GSjBVbTA1YVZZd1duSlhiVEZIVFVkR1NXRjZUazloYldRMVVqSmtWazVJYkU5VE1teEdZVWM1U0ZOWFpGTk5Na2w2VTIweFNGcDZRbmhSZWtwelpGZFNTRlp1YkZwV01EUjNXVlpvWVdKRmJIRldia3BPWVZSV00xcEdaRXRqTWtaWVZGaFdiRk5HYjNsV1IydDRZVlU1VlZwR2FGZFRTRUpSV1hwQ1UxVXhVa2RpU0ZacFltMW9kMVJXVms5alJtOTRWV3hrVkZJd05YVlpWbWhIVlRGV2NtUkVWazVXYTBWM1ZsVldUazFXWkZKUVZESnRjMWw1VDA5VlFtTm5RMXBSVVV0c05WRm9jWGhXWldad1RIVTVaeTFCZUU5WlRESmlNVGh2YkhSTGFFSkhTaTFVVjBFelVtNVhlRk4xZUZkVVVGTkdSRFZ3T0RONFpsVlBUVmwyV0ZCd04xRmlMVGhJTGxJd1JrWmhWVXAwVkc1YWFXSlVSbTlaYldoTldXdEdkVmRZYkUxaWEwbDRWMWN4TkdOR2JEVk9Wa3BPWWxaSk1sWlVSbXROUjFaMFUyeGFWR0p1UWxkV2JURTBWVEZTY2xWdFJrNVdia0pYVlRKMFQxWkdXbGxoUlZaV1pXdEtjbFZxUVRGVFZrWnlVMnhhVGxKc2NGTldiWEJQV1ZkU1YySXphRk5pVjJoVFZtcEtiMlJXVmxoa1IzUnBZa1UxV0ZsclZrOVdiVXBWWWtWV1ZtRnJTa2hhUjNoelZteEtkVkpzU2xkV1dFSktWakp3UTJNeFpITlNiR2hvVTBad1UxUlZaRk5STVZwSFdrVmtVbUpWV2tsWGExVjRWVEF4ZEZWcmRGZE5WbHBVVlZSS1NtUXhVbkpoUmtwWFlURndkbFpXV210aU1rcHpWRzVLYVZORldsaFpiWFIzVkRGc1YxVnNaRTVOV0VKSVYydFdNR0ZyTVhKWGJHeFhVbTFvV0ZaRVJtRmtSMVpKWTBaa1YySldTa2xXUmxKTFZESk5lVk5xV2xaaGVteFlWRmQ0UzJJeFdYbE5WRkpVVFd0YVIxUldWbXRXUjBwR1YyeGFXbFo2UlRCWFZscHpUbXhHVlZKdGNHbFNXRUkyVmtSR1YxbFhSWGxUYkd4V1ZrVmFWMWxyV21GamJIQklaVVZhYkZKdVFrWldNakYzWVVkRmVHTkhPVmRoYTFwVVZYcEdUbVZHV25OVGJFWlhVa1ZLTTFZeWRHRlhiVTUwWTBVeFVGZEZOSHBhUlZaYVRsWndSVkpZVW1saVZGWlJWREJrWVZWdFNsaGhSRXBVVWxad2VGWnJWbkprUjFKRllVVndhV0pXY0ZGWFJFbDRWbFV4ZEZsNlVtcFhTRUpHVld0a1ZrNUdXa1ZpUmxKb1RWWktObGR0ZUc5aVYxWnlZbnBDV0ZaVk1UWlhiWE4zWld4a1ZrNVlTbFJXUjFKWlYxZHJkMDVXU25KVmJUbFBZVlJHVEZScVNUVlNSWGh6VTFoa1UyRXhjRzlXYkZaM1RVWmFTRTVYUm1oV01IQldWVzB3TlZkdFNsaFZha3BXWVd0d1VGVXhXazlrVm1SMFVteE9VMlZ0WnpBPQ
+declare -gx REPLIT_ENVIRONMENT=production
+declare -gx XDG_CACHE_HOME=/home/runner/pro/.cache
+declare -gx NIXPKGS_ALLOW_UNFREE=1
+declare -gx LOCALE_ARCHIVE=/usr/lib/locale/locale-archive
+declare -gx REPL_LANGUAGE=html
+declare -gx COLORTERM=truecolor
+declare -gx NIX_PS1='\[\033[01;34m\]\w\[\033[00m\]\$ '
+declare -gx DENO_TLS_CA_STORE=system
+declare -gx __EGL_VENDOR_LIBRARY_FILENAMES=/nix/store/141m63y55hh07jcry2lk5w2x5x5bg0b0-mesa-24.2.6-drivers/share/glvnd/egl_vendor.d/50_mesa.json
+declare -gx DISPLAY=:0
+declare -gx LIBGL_DRIVERS_PATH=/nix/store/141m63y55hh07jcry2lk5w2x5x5bg0b0-mesa-24.2.6-drivers/lib/dri
+declare -gx DOCKER_CONFIG=/home/runner/pro/.config/docker
+declare -gx LANG=en_US.UTF-8
+declare -gx REPL_OWNER_ID=38316360
+declare -gx REPLIT_CLUSTER=worf
+declare -gx NIX_PROFILES='/nix/var/nix/profiles/default /home/runner/.nix-profile'
+declare -gx USER=runner
+declare -gx REQUESTS_CA_BUNDLE=/etc/ssl/certs/ca-certificates.crt
